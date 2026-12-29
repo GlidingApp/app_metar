@@ -1,0 +1,11 @@
+{
+  "name": "glidingapp-metar",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "serve -l 3000 --no-clipboard ."
+  },
+  "devDependencies": {
+    "serve": "^14.2.4"
+  }
+}
