@@ -22,5 +22,4 @@ The METAR comes from `metar.vatsim.net` and is refreshed every 10 minutes. Only 
 | `index.html`, `style.css` | The page |
 | `main.js` | Finds the ICAO code, loads the METAR and draws the wind rose |
 | `glidingConnector/` | The connection with GlidingApp. Do not change it |
-| `manifest.json` | What the app needs, copy it into the app settings in GlidingApp |
 | `glidingapp-app.txt` | The token that proves the address |
