@@ -2,8 +2,7 @@
   "apiVersion": "1",
   "languages": [],
   "scopes": [
-    { "name": "day.read", "reason": "Use the airfield of the day to show the METAR of that airfield" },
-    { "name": "club.read", "reason": "Use the airfield of the club when the day has no airfield with an ICAO code" }
+    { "name": "club.read", "reason": "Use the airfield of the club to show the METAR of that airfield" }
   ],
   "permissions": [],
   "slot": {
@@ -12,6 +11,7 @@
     "width": 1
   },
   "config": [
-    { "field": "icao", "name": "ICAO code of the airfield, used when the club has no ICAO code", "input_type": "text", "required": false, "extra": "Four letters, for example EHGR" }
+    { "field": "override_airfield", "name": "ICAO code of the airfield, replaces the airfield of the club", "input_type": "text", "required": false, "extra": "Four letters, for example EHGR" },
+    { "field": "airfield_orientation", "name": "Runway orientation for the wind rose", "input_type": "text", "required": false, "regex": "^(0[1-9]|[1-2][0-9]|3[0-6])[LCR]?(/(0[1-9]|[1-2][0-9]|3[0-6])[LCR]?)?$", "extra": "For example 31/13" }
   ]
 }
